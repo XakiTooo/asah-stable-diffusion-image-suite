@@ -1,0 +1,33 @@
+# Python and editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv*/
+venv/
+.vscode/
+.DS_Store
+Thumbs.db
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+ngrok.yml
+ngrok.yaml
+*model_path.txt
+# Downloads, generated logs and archives
+cache/
+.cache/
+*.log
+*.tmp
+*.part
+*.zip
+*.rar
+
+# Model cache, generated runtime output, recordings
+outputs_pipeline/
+outputs_streamlit/
+*.safetensors
+*.ckpt
+*.mp4
+vidio/
